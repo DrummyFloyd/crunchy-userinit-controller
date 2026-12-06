@@ -46,7 +46,7 @@ jobs:
 
       - name: Pytest coverage comment
         if: github.event_name == 'pull_request'
-        uses: MishaKav/pytest-coverage-comment@062c68db83579e1486659063342ff0e25c13388f # main
+        uses: MishaKav/pytest-coverage-comment@38c3e0798b1109df8cfeac8eabd2d492c5485f46 # main
         with:
           junitxml-path: .coverage/junit.xml
           title: Coverage Report
