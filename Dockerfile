@@ -1,5 +1,5 @@
 # Use a Python image with uv pre-installed
-FROM ghcr.io/astral-sh/uv:python3.15-alpine@sha256:b377fc23f364233c687ba23cb13cd0606724705f15b93891dc4713fff0c30250
+FROM ghcr.io/astral-sh/uv:python3.15-alpine@sha256:e73171fa18015d13901d19a8c9c34a016f30f7884888dd5010d4a653421f2768
 
 WORKDIR /app
 
