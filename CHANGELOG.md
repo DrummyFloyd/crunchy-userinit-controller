@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.5](https://github.com/DrummyFloyd/crunchy-userinit-controller/compare/v1.2.4...v1.2.5) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency kubernetes-asyncio to v37 ([#362](https://github.com/DrummyFloyd/crunchy-userinit-controller/issues/362)) ([c4680ad](https://github.com/DrummyFloyd/crunchy-userinit-controller/commit/c4680ad26941badcf20ebdb17720596f447c6009))
+
 ## [1.2.4](https://github.com/DrummyFloyd/crunchy-userinit-controller/compare/v1.2.3...v1.2.4) (2026-11-28)
 
 
